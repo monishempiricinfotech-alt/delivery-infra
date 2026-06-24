@@ -1,0 +1,6 @@
+﻿release: Account Experience 2.0
+requires:
+  - SAM1-4
+  - KAN-10
+  - KAN-6
+
